@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated": "2026-11-25",
+  "generated": "2026-11-29",
   "source": "Official Grok YouTube channel. Each video uses its transcript. Study items from the earlier lesson file are kept only on the video they came from.",
   "howToExtend": "Append one object to videos. Use the YouTube id, title, url, duration, and lengthSeconds. Set watchOnly true when the transcript has no lesson. Otherwise add a summary, concepts, flashcards, and quiz from that video's transcript. For a video of about 30 minutes or more, add chapters with a title, approximate seconds, and concepts. Point a new scenario at the video id.",
   "videos": [
@@ -2148,8 +2148,212 @@
       "legacyLesson": 19
     },
     {
-      "id": "91J3eaBH6no",
+      "id": "hr4I3kKpNBc",
       "order": 15,
+      "title": "Grok Bot for Finance Teams: How we built our order-to-cash Bots",
+      "url": "https://www.youtube.com/watch?v=hr4I3kKpNBc",
+      "duration": "56:24",
+      "lengthSeconds": 3384,
+      "published": "2026-11-28",
+      "watchOnly": false,
+      "summary": "Paul Baines (order-to-cash lead) and Will (revenue accounting) show how their finance team put structure around the process first, then handed it to a set of one-job bots with rulebooks kept in a reviewed code repo, scoped access, and human sign-off.",
+      "concepts": [
+        "Bot owns the doing, a person owns the outcome",
+        "Structure the process before adding AI",
+        "Rulebooks reviewed like code",
+        "One job per bot, scoped access",
+        "Observe, propose, act with approval, act and log",
+        "Preventative and detective controls"
+      ],
+      "chapters": [
+        {
+          "title": "From chatbots to AI teammates",
+          "seconds": 150,
+          "concepts": [
+            "Three phases: chatbots, agents running skills, bots owning workflows",
+            "Most finance teams are still in phase one or between one and two",
+            "It owns the doing, a person owns the outcome"
+          ]
+        },
+        {
+          "title": "Structure first: build the rails",
+          "seconds": 424,
+          "concepts": [
+            "Map steps, sources of truth, and checks before automating",
+            "Apps with scoped permissions bound what a bot can do",
+            "Resilience: a person can run the same steps if connectors go down",
+            "First bot trained on months of Slack messages"
+          ]
+        },
+        {
+          "title": "Rulebooks in a code repo",
+          "seconds": 812,
+          "concepts": [
+            "A wiki is editable live with no approval flow",
+            "One folder per bot: hard rules, knowledge, skills, change log, owner file",
+            "One preparer, one reviewer, no override switch",
+            "Rollbacks are reviewed pull requests too"
+          ]
+        },
+        {
+          "title": "The order-to-cash bot chain",
+          "seconds": 1263,
+          "concepts": [
+            "Closed-won Slack post triggers provisioning and billing bots",
+            "Collections, cash applications, and billing support bots",
+            "Apollo, the chief-of-staff bot, surfaces blockers and judgment calls",
+            "Segregation of duties: one job per bot"
+          ]
+        },
+        {
+          "title": "Access, launch stages, and controls",
+          "seconds": 1900,
+          "concepts": [
+            "Scope a bot's credentials tighter than your own",
+            "Bots flag CRM mismatches instead of fixing them",
+            "Four launch stages: observe, propose, act with approval, act and log",
+            "Preventative and detective controls; month-end still signed by a person"
+          ]
+        },
+        {
+          "title": "Demo and Q&A",
+          "seconds": 2453,
+          "concepts": [
+            "Demo: closed-won to cash in the bank in Slack",
+            "Build the knowledge base from three months of channel history",
+            "India tax ID flag with a 24-hour window",
+            "Wish list: revenue accounting bot and audit bot"
+          ]
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Who owns what with bots?",
+          "back": "The bot owns the doing; a person still owns the outcome."
+        },
+        {
+          "front": "Three phases of the AI journey",
+          "back": "Chatbots (prompt and response), agents running skills on a cadence, then bots owning whole workflows end to end."
+        },
+        {
+          "front": "Structure first",
+          "back": "They didn't point AI at a manual process. They mapped steps, sources of truth, and checks, built apps with scoped permissions, then taught bots to run inside them."
+        },
+        {
+          "front": "Why build the app first?",
+          "back": "Control (if the button doesn't exist, the bot can't press it) and resilience (a person can do the same steps during an outage)."
+        },
+        {
+          "front": "Problem with a wiki rulebook",
+          "back": "Anyone with access can edit it live, with no approval flow. That was a control gap."
+        },
+        {
+          "front": "Rulebook repo layout",
+          "back": "One folder per bot: standing instructions and hard rules, reference knowledge, step-by-step skills, a change log, and an owner file."
+        },
+        {
+          "front": "Changing a rulebook",
+          "back": "Propose a pull request with a change log entry; a different person must approve. No override switch, even for admins."
+        },
+        {
+          "front": "Apollo",
+          "back": "Paul's chief-of-staff bot. It surfaces system blockers and judgment calls as cards."
+        },
+        {
+          "front": "Why not one bot for the whole process?",
+          "back": "Same segregation of duties as people: one job per bot, scoped permissions per step, easier debugging, smaller rulebooks."
+        },
+        {
+          "front": "Four launch stages",
+          "back": "Observe, propose (work on paper), act with approval, act and log."
+        },
+        {
+          "front": "Fix for missed deals",
+          "back": "A rule change: the provisioning bot rechecks the last 48 hours once a day and logs each deal first, so nothing is missed or done twice."
+        },
+        {
+          "front": "Detective controls",
+          "back": "Every action logged, daily summaries reviewed by a person, and month-end reconciliation still signed off by a person."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "What triggers the provisioning and billing bots?",
+          "correct": "A post in the closed-won Slack channel when a deal closes",
+          "wrong": [
+            "A weekly spreadsheet export",
+            "A manual email from the rep"
+          ],
+          "why": "The provisioning bot reads the signed order PDF, not just the CRM summary."
+        },
+        {
+          "question": "Where do the finance bots' rulebooks live?",
+          "correct": "In a code repository on Origin, reviewed like code",
+          "wrong": [
+            "In a Notion page anyone can edit",
+            "Only in each bot's memory"
+          ],
+          "why": "Every change is reviewed and approved before a bot sees it."
+        },
+        {
+          "question": "Will has CRM write access but wants the bot read-only. What enforces that?",
+          "correct": "The bot's credential is scoped read-only",
+          "wrong": [
+            "Asking the bot nicely in its instructions",
+            "Nothing, bots inherit the owner's access"
+          ],
+          "why": "You can scope a connection tighter than the person who set up the bot."
+        },
+        {
+          "question": "The contract and the CRM disagree. What does the bot do?",
+          "correct": "Flags it to a person; RevOps fixes it at the source",
+          "wrong": [
+            "Edits the CRM itself",
+            "Ignores the difference"
+          ],
+          "why": "Bots shouldn't be gatekeepers of someone else's system of record."
+        },
+        {
+          "question": "Which launch stage has the bot do work on paper for review?",
+          "correct": "Propose",
+          "wrong": [
+            "Act and log",
+            "Observe"
+          ],
+          "why": "Every miss in that stage becomes a rule."
+        },
+        {
+          "question": "What share of internal billing questions does the billing support bot handle in real time?",
+          "correct": "About 99%",
+          "wrong": [
+            "About 25%",
+            "None; it only drafts"
+          ],
+          "why": "It was their first bot."
+        },
+        {
+          "question": "How did they get started on a knowledge base?",
+          "correct": "Scraped three months of channel activity to see questions and answers",
+          "wrong": [
+            "Hired consultants to write it",
+            "Skipped it and let the bot guess"
+          ],
+          "why": "AI speeds up building the knowledge, not just the outcome."
+        },
+        {
+          "question": "What next bots are on their wish list?",
+          "correct": "A revenue accounting bot and an audit bot",
+          "wrong": [
+            "A sales prospecting bot",
+            "A payroll bot"
+          ],
+          "why": "Contract review and ASC 606 memos; answering auditor sample requests in real time."
+        }
+      ]
+    },
+    {
+      "id": "91J3eaBH6no",
+      "order": 16,
       "title": "When Your Customer Is a Superintelligent Agent: How Coinbase uses Grok Bot",
       "url": "https://www.youtube.com/watch?v=91J3eaBH6no",
       "duration": "49:51",
@@ -2293,7 +2497,7 @@
     },
     {
       "id": "rcwwIEmfcjk",
-      "order": 16,
+      "order": 17,
       "title": "SpaceXSI x Bain: What boardrooms are asking about the SI SDLC",
       "url": "https://www.youtube.com/watch?v=rcwwIEmfcjk",
       "duration": "43:45",
@@ -2437,7 +2641,7 @@
     },
     {
       "id": "_apu1u-RuI8",
-      "order": 17,
+      "order": 18,
       "title": "SpaceXSI for Higher Education: How SI is saving time across campus",
       "url": "https://www.youtube.com/watch?v=_apu1u-RuI8",
       "duration": "58:28",
@@ -2586,7 +2790,7 @@
     },
     {
       "id": "mykpZ18bkGk",
-      "order": 18,
+      "order": 19,
       "title": "SpaceXSI for Students",
       "url": "https://www.youtube.com/watch?v=mykpZ18bkGk",
       "duration": "43:45",
@@ -2744,7 +2948,7 @@
     },
     {
       "id": "W34FDMm1nCk",
-      "order": 19,
+      "order": 20,
       "title": "Introducing Grok Voice Agent Builder",
       "url": "https://www.youtube.com/watch?v=W34FDMm1nCk",
       "duration": "0:46",
@@ -2844,7 +3048,7 @@
     },
     {
       "id": "SIfDV2JjLL4",
-      "order": 20,
+      "order": 21,
       "title": "Introducing Grok Imagine 1.5 Video",
       "url": "https://www.youtube.com/watch?v=SIfDV2JjLL4",
       "duration": "0:37",
@@ -2897,7 +3101,7 @@
     },
     {
       "id": "pS6_5PNS8qs",
-      "order": 21,
+      "order": 22,
       "title": "Introducing Grok 4.5: Fast, affordable intelligence",
       "url": "https://www.youtube.com/watch?v=pS6_5PNS8qs",
       "duration": "0:56",
@@ -2912,7 +3116,7 @@
     },
     {
       "id": "ffNQGX6gXaU",
-      "order": 22,
+      "order": 23,
       "title": "Use 14 references in Grok Imagine videos",
       "url": "https://www.youtube.com/watch?v=ffNQGX6gXaU",
       "duration": "0:40",
@@ -2927,7 +3131,7 @@
     },
     {
       "id": "OvBayqdwUag",
-      "order": 23,
+      "order": 24,
       "title": "Odyssey Pilot Scene featuring Genre AI and Grok Imagine",
       "url": "https://www.youtube.com/watch?v=OvBayqdwUag",
       "duration": "2:49",
@@ -2942,7 +3146,7 @@
     },
     {
       "id": "3gNg7NdoPIk",
-      "order": 24,
+      "order": 25,
       "title": "Odyssey Pilot featuring Wonder Studios and Grok Imagine",
       "url": "https://www.youtube.com/watch?v=3gNg7NdoPIk",
       "duration": "4:09",
@@ -3156,6 +3360,16 @@
       ],
       "why": "Competitive Carl pattern from the enterprise session.",
       "video": "jcKcAfJtTlk"
+    },
+    {
+      "situation": "A GConf bot keeps its rules in a shared doc that anyone on the team can edit live.",
+      "correct": "Move the rulebook to a repo where every change needs a second person's approval",
+      "wrong": [
+        "Let the bot rewrite its own rules without review",
+        "Keep the doc and trust that nobody edits it"
+      ],
+      "why": "The finance team treats a bot's rulebook like code: one preparer, one reviewer, no override.",
+      "video": "hr4I3kKpNBc"
     }
   ]
 }

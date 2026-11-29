@@ -477,7 +477,7 @@ function renderGameIndex() {
     <ol class="game-list">
       ${gameRow("match", "Match the meaning", "Pair each term with its meaning. The clock runs and every miss counts.", games.match, "Best score")}
       ${gameRow("which", "Which video is this?", "A card appears. Pick the video it comes from. You have 60 seconds.", games.which, "Best correct")}
-      ${gameRow("scenarios", "GConf scenarios", "Twenty GConf situations from the course. Pick the move that solves each one.", games.scenarios, "Best correct")}
+      ${gameRow("scenarios", "GConf scenarios", `${scenarios().length} GConf situations from the course. Pick the move that solves each one.`, games.scenarios, "Best correct")}
       ${gameRow("swap", "Straight or swapped", "A term and a meaning appear. Say whether the meaning belongs to that term. 45 seconds.", games.swap, "Best correct")}
     </ol>
   </section>`;

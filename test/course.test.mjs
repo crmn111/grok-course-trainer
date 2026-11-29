@@ -12,11 +12,11 @@ function durationSeconds(duration) {
 }
 
 test("course file has one study unit per channel video", () => {
-  assert.equal(course.videos.length, 24);
-  assert.equal(course.scenarios.length, 20);
+  assert.equal(course.videos.length, 25);
+  assert.equal(course.scenarios.length, 21);
   const ids = course.videos.map((video) => video.id);
-  assert.equal(new Set(ids).size, 24);
-  assert.deepEqual(course.videos.map((video) => video.order), Array.from({ length: 24 }, (_, index) => index + 1));
+  assert.equal(new Set(ids).size, 25);
+  assert.deepEqual(course.videos.map((video) => video.order), Array.from({ length: 25 }, (_, index) => index + 1));
   assert.equal(course.videos[0].id, "F1_0Lkp16Rc");
   assert.equal(course.videos.at(-1).id, "3gNg7NdoPIk");
   assert.deepEqual(
