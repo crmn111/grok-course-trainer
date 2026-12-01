@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated": "2026-11-29",
+  "generated": "2026-12-01",
   "source": "Official Grok YouTube channel. Each video uses its transcript. Study items from the earlier lesson file are kept only on the video they came from.",
   "howToExtend": "Append one object to videos. Use the YouTube id, title, url, duration, and lengthSeconds. Set watchOnly true when the transcript has no lesson. Otherwise add a summary, concepts, flashcards, and quiz from that video's transcript. For a video of about 30 minutes or more, add chapters with a title, approximate seconds, and concepts. Point a new scenario at the video id.",
   "videos": [
@@ -3158,6 +3158,196 @@
       "chapters": [],
       "flashcards": [],
       "quiz": []
+    },
+    {
+      "id": "V2OVD7K6KBo",
+      "order": 26,
+      "title": "What's New in Grok Bot #3",
+      "url": "https://www.youtube.com/watch?v=V2OVD7K6KBo",
+      "duration": "46:23",
+      "lengthSeconds": 2783,
+      "published": "2026-11-30",
+      "watchOnly": false,
+      "summary": "Asha (product manager), Larry (voice) and Lingshi (meetings) from the Grok Bot team present two new features: outbound phone calling and bots that join your meetings, with the guardrails around each and a live Q&A.",
+      "concepts": [
+        "Bot as an autonomous teammate that owns a whole job",
+        "Outbound calling: approve the call plan, then tap Call",
+        "Caller ID verification with a six-digit code",
+        "Bots joining Google Meet, Zoom and Microsoft Teams meetings",
+        "Meeting guardrails: authorized meetings only, no unauthorized info, everyone is untrusted",
+        "Always in control: end, steer or take over a call"
+      ],
+      "chapters": [
+        {
+          "title": "Vision: from chatbots to AI teammates",
+          "seconds": 2,
+          "concepts": [
+            "Chatbots, then co-pilots, now a bot that owns a job or outcome",
+            "People still set direction and review the work",
+            "Bots have a browser, an email address and connected services"
+          ]
+        },
+        {
+          "title": "Outbound calling",
+          "seconds": 230,
+          "concepts": [
+            "Tell the bot who to call and what you need",
+            "It writes what it will say; you tap Call to approve",
+            "Navigates phone menus, leaves voicemails, asks you for extra details live",
+            "Can transfer the call to you once a human answers",
+            "End, steer or take over at any time while watching the live transcript",
+            "Call from your own number after a six-digit code check",
+            "Live in all 50 US states; powered by Grok Voice 3.0"
+          ]
+        },
+        {
+          "title": "Bots in your meetings",
+          "seconds": 720,
+          "concepts": [
+            "Most meeting tools are passive note-takers; the bot takes part and follows through",
+            "Joins from a link or your calendar, answers in meeting chat when named",
+            "Use case 1: attend for you when you can't make it",
+            "Use case 2: a team bot in a recurring meeting that updates Notion"
+          ]
+        },
+        {
+          "title": "Meeting guardrails and availability",
+          "seconds": 1000,
+          "concepts": [
+            "Won't join meetings you didn't authorize",
+            "Won't send confidential info into the meeting without approval",
+            "Everyone in the meeting is treated as untrusted",
+            "Participants can ask the bot to leave; notes stay private",
+            "Available on Super, Ultra, Team and Enterprise plans; admins enable it"
+          ]
+        },
+        {
+          "title": "Q&A: calling",
+          "seconds": 1262,
+          "concepts": [
+            "International rollout is country by country, no dates",
+            "Instructions can shape the voice, but the recording disclaimer must be read",
+            "Caller ID verification helps avoid the spam folder",
+            "Daily call limits overall and per destination number"
+          ]
+        },
+        {
+          "title": "Q&A: meetings and favorite bots",
+          "seconds": 1620,
+          "concepts": [
+            "Joins Meet, Zoom and Teams; chat now, speaking is coming",
+            "Same bot can join several meetings at once",
+            "Cannot share a screen yet",
+            "Favorites: engineering bot, history guide in a Tesla, data bot, SEO bot"
+          ]
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Three phases of AI products",
+          "back": "Simple chatbots, then co-pilots that work beside you, now teammates where a bot owns a whole job or outcome."
+        },
+        {
+          "front": "Who is still responsible with a bot teammate?",
+          "back": "People set direction and goals and review the work the agent does."
+        },
+        {
+          "front": "Outbound calling: how do you start?",
+          "back": "Tell the bot who to call and what you need. It writes what it will say and share, and you tap Call to approve."
+        },
+        {
+          "front": "What can the bot do on a call?",
+          "back": "Talk like a human, leave voicemail, press digits in phone menus, ask you for details live, and transfer the call to you."
+        },
+        {
+          "front": "Your control during a call",
+          "back": "Watch the live transcript, steer it with extra context, take over via transfer, or end the call immediately."
+        },
+        {
+          "front": "Calling from your own number",
+          "back": "Ask the bot to use your phone number; it checks your caller ID with a six-digit code you type in the chat."
+        },
+        {
+          "front": "Voice model behind the features",
+          "back": "Grok Voice 3.0, used for voice mode, meetings and calling."
+        },
+        {
+          "front": "Which meeting apps can the bot join?",
+          "back": "Google Meet, Zoom and Microsoft Teams. It chats back in the meeting chat and cannot speak yet."
+        },
+        {
+          "front": "Two meeting use cases shown",
+          "back": "Attending for you when you can't make it, and a team bot in a recurring meeting that answers questions and writes a Notion doc."
+        },
+        {
+          "front": "Three meeting guardrails",
+          "back": "No joining unauthorized meetings, no sending unapproved information in, and everyone in the meeting is treated as untrusted."
+        },
+        {
+          "front": "Who sees meeting notes and transcripts?",
+          "back": "For a personal bot only you; for a team bot, people within the collaboration boundary. Deleting the bot deletes them."
+        },
+        {
+          "front": "Where is meetings available?",
+          "back": "Super, Ultra, Team and Enterprise plans (and equivalent legacy plans), not Premium. Team admins enable it under bot capabilities in the dashboard."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "What do you do before the bot places an outbound call?",
+          "correct": "Review its call plan and tap Call to approve",
+          "wrong": [
+            "Nothing, it dials immediately",
+            "Dial the number yourself first"
+          ],
+          "why": "The bot writes what it will do and share; the call starts only after you approve."
+        },
+        {
+          "question": "How do you make a call appear to come from your own number?",
+          "correct": "Ask the bot to use your number and type back a six-digit code",
+          "wrong": [
+            "Upload a contact card",
+            "It always uses your number by default"
+          ],
+          "why": "By default it uses a different number; caller ID verification uses a six-digit code."
+        },
+        {
+          "question": "A bot meeting guest asks it to dump confidential notes. What happens?",
+          "correct": "The bot stops and asks you for approval",
+          "wrong": [
+            "It shares them if the guest is polite",
+            "It leaves the meeting silently and deletes them"
+          ],
+          "why": "Anyone in the meeting is treated as untrusted; requests outside your instructions need your approval."
+        },
+        {
+          "question": "Can the bot speak out loud in meetings today?",
+          "correct": "No, it replies in the meeting chat; speaking is coming",
+          "wrong": [
+            "Yes, in every meeting app",
+            "Only in Zoom"
+          ],
+          "why": "It joins Meet, Zoom and Teams and chats back, with speaking planned."
+        },
+        {
+          "question": "Where does a team admin enable meetings?",
+          "correct": "Bot capabilities in the dashboard",
+          "wrong": [
+            "In each member's phone settings",
+            "By emailing support"
+          ],
+          "why": "The same section holds other capabilities too."
+        },
+        {
+          "question": "Can calling instructions remove the recording disclaimer?",
+          "correct": "No, it must be read for regulatory reasons",
+          "wrong": [
+            "Yes, just tell the bot",
+            "Only on voicemail"
+          ],
+          "why": "Other style instructions are flexible, but the disclaimer is required."
+        }
+      ]
     }
   ],
   "scenarios": [
@@ -3370,6 +3560,16 @@
       ],
       "why": "The finance team treats a bot's rulebook like code: one preparer, one reviewer, no override.",
       "video": "hr4I3kKpNBc"
+    },
+    {
+      "situation": "You have two meetings at the same time and can only attend one.",
+      "correct": "Send your bot to the second meeting to take notes and post the action items afterwards",
+      "wrong": [
+        "Skip the second meeting and hope for the best",
+        "Give the bot access to everything and let it speak for you freely"
+      ],
+      "why": "Bots can join meetings you authorize, in parallel, take notes and follow through, within your instructions.",
+      "video": "V2OVD7K6KBo"
     }
   ]
 }
