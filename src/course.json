@@ -3348,6 +3348,21 @@
           "why": "Other style instructions are flexible, but the disclaimer is required."
         }
       ]
+    },
+    {
+      "id": "VQBtarB3P9o",
+      "order": 27,
+      "title": "Introducing Grok Bot 1.0",
+      "url": "https://www.youtube.com/watch?v=VQBtarB3P9o",
+      "duration": "1:20",
+      "lengthSeconds": 80,
+      "published": "2026-12-03",
+      "watchOnly": true,
+      "summary": "An 80-second promo skit with music. The spoken part is a short exchange about joining a call, leading an announcement with sound quality, and sharing a deck with an ad agency while keeping a sensitive slide out. There is no teaching content to quiz.",
+      "concepts": [],
+      "chapters": [],
+      "flashcards": [],
+      "quiz": []
     }
   ],
   "scenarios": [
