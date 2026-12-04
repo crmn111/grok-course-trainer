@@ -4,7 +4,7 @@ import test from "node:test";
 
 const course = JSON.parse(readFileSync(new URL("../src/course.json", import.meta.url), "utf8"));
 
-const WATCH_ONLY = ["pS6_5PNS8qs", "ffNQGX6gXaU", "OvBayqdwUag", "3gNg7NdoPIk"];
+const WATCH_ONLY = ["pS6_5PNS8qs", "ffNQGX6gXaU", "OvBayqdwUag", "3gNg7NdoPIk", "VQBtarB3P9o"];
 
 function durationSeconds(duration) {
   const [minutes, seconds] = duration.split(":").map(Number);
