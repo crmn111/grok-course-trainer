@@ -3363,6 +3363,225 @@
       "chapters": [],
       "flashcards": [],
       "quiz": []
+    },
+    {
+      "id": "0NLQWzSFz_k",
+      "order": 28,
+      "title": "SpaceXSI for Local Government",
+      "url": "https://www.youtube.com/watch?v=0NLQWzSFz_k",
+      "duration": "51:36",
+      "lengthSeconds": 3096,
+      "published": "2026-12-09",
+      "watchOnly": false,
+      "summary": "Lindsay Scott (public sector, state, local and higher ed) and Jet Semrick (field engineer) show how state and local government teams can use Grok Build for small engineering teams and Grok Bot for routine knowledge work. In a demo for a fictional city called Moonbase, bots triage a 311 request, build a sourced timeline from connected records, take a website bug reported in Slack to a pull request, and check an emailed permit application, followed by building a Chief of Staff bot with a weekly routine, projects in Grok Build, and a Q&A on security, spend and procurement.",
+      "concepts": [
+        "Grok Build for coding work, Grok Bot for knowledge work",
+        "Hand rote, repetitive work to bots so people focus on strategic work",
+        "Single-bot routines versus multi-bot workflows",
+        "Bots meet you where you work: chat, Slack, Teams, email",
+        "Drafts for staff review before anything is sent",
+        "A shared system of record for bots across a team",
+        "Bots are meant to be taught over time"
+      ],
+      "chapters": [
+        {
+          "title": "The platform, Grok Build and enterprise security",
+          "seconds": 74,
+          "concepts": [
+            "Coding work: Grok Build and the Grok API; knowledge work: Grok Chat and Grok Bot",
+            "Grok Build has three interfaces: agent view, IDE and CLI",
+            "Cloud agent orchestration runs planning, execution, review and deployment in the background",
+            "Model agnostic: mix and match models for intelligence, cost and speed",
+            "Bugbot finds and fixes issues before production; automations are event-driven cloud agents",
+            "Enterprise controls over network access, MCPs, where humans take over, secrets and egress"
+          ]
+        },
+        {
+          "title": "Grok Bot for routine knowledge work and use cases",
+          "seconds": 338,
+          "concepts": [
+            "From chatbots to copilots to AI teammates that use the same tools as people",
+            "Rote repetitive work (email, reports, scheduling, permit status) versus strategic high-value work",
+            "Use cases: 311 triage, bills and legislation, public records requests, IT help desk, permit intake",
+            "Why Grok Bot: easy to use, always on, uses tools like you, shareable templates"
+          ]
+        },
+        {
+          "title": "Single-bot and multi-bot workflows",
+          "seconds": 629,
+          "concepts": [
+            "Concierge bot with a weekday 8:00 a.m. routine that scans the help desk queue and drafts replies",
+            "Multi-bot workflow triggered by a call: concierge, records and quality assurance bots work together",
+            "Engineering version: a bug is triaged, fixed and merged by agents"
+          ]
+        },
+        {
+          "title": "Inside Grok Bot: 311 triage and records requests",
+          "seconds": 833,
+          "concepts": [
+            "Fictional city Moonbase; bots grouped by type of work",
+            "Software engineer bot runs the test suite every morning and stores context in its library",
+            "311 bot: an airlock 4 issue is classed as a habitat issue and connected to the base safety office",
+            "Records bot searches connected records databases and builds a timeline with sources"
+          ]
+        },
+        {
+          "title": "IT Help Desk Bot in Slack",
+          "seconds": 1307,
+          "concepts": [
+            "The bot lives in a Slack channel (also Teams) instead of being prompted in the app",
+            "A wrong event date on the website is reported in Slack",
+            "The bot finds the Moonbase repo, sends the bug to a Grok Build agent, opens a pull request",
+            "In about 10 minutes it sent a screenshot of the change and bots reviewed the pull request"
+          ]
+        },
+        {
+          "title": "Permit intake over email",
+          "seconds": 1453,
+          "concepts": [
+            "Each bot can have an email address to receive information and write drafts",
+            "A lunar housing application PDF is emailed to the Permit Intake Bot",
+            "A routine watches the inbox for outstanding items",
+            "The bot compares the application with its criteria and drafts a reply; a staff member approves sending"
+          ]
+        },
+        {
+          "title": "Building a Chief of Staff Bot with routines",
+          "seconds": 1724,
+          "concepts": [
+            "Create a new bot, pick an icon and color, give it its role: manage the team of agents for Moonbase",
+            "Routine created in chat: every Monday morning, report launches from Earth over the next month",
+            "Voice mode is handy for giving a bot lots of context when training it"
+          ]
+        },
+        {
+          "title": "Projects in Grok Build",
+          "seconds": 1937,
+          "concepts": [
+            "Projects isolate a repository or part of one: events and live status, city services, design system, CI and bug repair",
+            "The design system project collects colors, typography, spacing and accessibility decisions",
+            "A context library built up over time for bots and Grok Build agents"
+          ]
+        },
+        {
+          "title": "Q&A: security, spend, legacy software and team bots",
+          "seconds": 2124,
+          "concepts": [
+            "Security: FedRAMP certified (moderate about to be released, working on high); BAA for everything except Grok Bot for now; US-based residency, privacy mode, zero data retention",
+            "Spend: usage tab in settings broken down by bot; unified spend across Grok Build, the API and Grok Bot in the dashboard",
+            "Enterprise agreement usually about $25,000 a year as a bucket of tokens; direct or via reseller",
+            "Legacy software without an API: virtual desktop and teach a task by recording the screen",
+            "Five people, many bots: keep one shared system of record, for example a shared Google Drive",
+            "Team bots use the account of whoever makes the request and pull in a virtual desktop when needed"
+          ]
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Which product for which work?",
+          "back": "Grok Build (and the Grok API) for coding work; Grok Chat and Grok Bot for knowledge work."
+        },
+        {
+          "front": "Grok Build's three interfaces",
+          "back": "Agent view (monitor and manage agents), an IDE, and a CLI for developers who prefer the terminal."
+        },
+        {
+          "front": "What are automations in Grok Build?",
+          "back": "Event-driven cloud agents that don't need to be prompted by an individual user."
+        },
+        {
+          "front": "Rote versus strategic work",
+          "back": "Bots take rote, repetitive work (checking email, reports, scheduling, permit status) through routines and automations, so people can focus on decisions and trade-offs."
+        },
+        {
+          "front": "Single-bot concierge routine",
+          "back": "Weekdays at 8:00 a.m. it scans the help desk queue, works out routing, and drafts replies for you to review and send."
+        },
+        {
+          "front": "Multi-bot workflow in the demo",
+          "back": "A call triggers the concierge bot, which checks policy and past cases with the records bot and works with a quality assurance bot to reproduce the issue and draft a reply."
+        },
+        {
+          "front": "311 bot: airlock 4",
+          "back": "It identified a habitat issue, connected it to the base safety office, and asked for an email so it could give an update."
+        },
+        {
+          "front": "Records bot value",
+          "back": "It searches connected records databases and folders and builds a timeline of events (emails, filed documents) that shows exactly where each piece came from."
+        },
+        {
+          "front": "IT Help Desk Bot flow",
+          "back": "A website bug reported in Slack goes to the bot, which finds the repo, deploys a Grok Build coding agent and opens a pull request for you to approve, in about 10 minutes."
+        },
+        {
+          "front": "Permit Intake Bot",
+          "back": "An application PDF arrives by email; a routine watches the inbox; the bot checks it against its criteria and drafts a reply. A staff member approves the response and humans make the final decision."
+        },
+        {
+          "front": "Legacy apps with no API",
+          "back": "The bot has a virtual desktop, stores logins securely and logs in like your user. Use teach a task to record how you click through the app."
+        },
+        {
+          "front": "Team reporting across many bots",
+          "back": "Make sure the bots work in one shared system of record, such as a shared Google Drive or a ticketing system like Linear or Jira."
+        }
+      ],
+      "quiz": [
+        {
+          "question": "In the Moonbase 311 demo, what did the bot do with the airlock 4 issue?",
+          "correct": "Classed it as a habitat issue, connected it to the base safety office, and asked for an email for updates",
+          "wrong": [
+            "Closed the request without a reply",
+            "Forwarded it to the permit office"
+          ],
+          "why": "The 311 bot routes requests to the right agency and can escalate issues when needed."
+        },
+        {
+          "question": "How was the IT Help Desk Bot reached in the demo?",
+          "correct": "Through a Slack channel where a website issue was reported",
+          "wrong": [
+            "Only by typing in the Grok Bot app",
+            "By a phone call to the concierge bot"
+          ],
+          "why": "Bots can live in the apps you already use, such as Slack or Teams."
+        },
+        {
+          "question": "What does the Permit Intake Bot produce?",
+          "correct": "A drafted email listing what the applicant needs to change or review, for staff to approve",
+          "wrong": [
+            "A final permit approval sent automatically",
+            "A pull request in the Moonbase repo"
+          ],
+          "why": "The bot drafts the reply; a person on the team approves the response."
+        },
+        {
+          "question": "What did Lindsay say about BAAs and Grok Bot?",
+          "correct": "There are BAAs for everything except Grok Bot at the moment; they are working on it",
+          "wrong": [
+            "Every product including Grok Bot has a BAA",
+            "No product has a BAA"
+          ],
+          "why": "She said if any HIPAA data is in Grok Bot, they have been routing around that."
+        },
+        {
+          "question": "Where can a team see unified spend across Grok Build, the API and Grok Bot?",
+          "correct": "In the Grok dashboard, with a breakdown by bot",
+          "wrong": [
+            "Only in each bot's chat history",
+            "Nowhere; spend can't be tracked"
+          ],
+          "why": "Individuals use the usage tab in settings; teams use the dashboard."
+        },
+        {
+          "question": "How can you help a bot work with legacy software that changes?",
+          "correct": "Use teach a task so the bot records your screen as you show it where to look",
+          "wrong": [
+            "Create the bot once and never touch it again",
+            "Rewrite the legacy software first"
+          ],
+          "why": "Bots are meant to be taught over time, like training a new employee."
+        }
+      ]
     }
   ],
   "scenarios": [
@@ -3585,6 +3804,16 @@
       ],
       "why": "Bots can join meetings you authorize, in parallel, take notes and follow through, within your instructions.",
       "video": "V2OVD7K6KBo"
+    },
+    {
+      "situation": "Five GConf staff each use their own bot to handle speaker and sponsor applications, and at month end you want one report of all applications received, open and declined.",
+      "correct": "Have all the bots store their records in one shared system of record, such as a shared Google Drive",
+      "wrong": [
+        "Ask each person to copy their bot's chat history into one document",
+        "Merge all five bots into one bot and delete the rest"
+      ],
+      "why": "In the local government Q&A, the advice was that it matters less whether it's a team bot or individual bots; the bots need one shared system of record to pull from.",
+      "video": "0NLQWzSFz_k"
     }
   ]
 }
